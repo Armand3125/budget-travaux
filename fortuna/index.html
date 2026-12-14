@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#13231c">
-<title>Fortuna V5R7</title>
+<title>Fortuna V6R1</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%9B%EF%B8%8F%3C/text%3E%3C/svg%3E">
 <style>
 :root{--bg:#f3f5f0;--card:#fff;--ink:#17221d;--muted:#728078;--line:#dfe5df;--green:#285c46;--green2:#3e7b5f;--soft:#e8efe9;--gold:#c89c45;--red:#bb4c4c;--shadow:0 12px 36px rgba(36,58,46,.08);--radius:18px}
@@ -732,11 +732,16 @@ body.forceMobile .apartmentBudget,body.forceMobile .financeGrid{display:none!imp
  .houseSummary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:16px}.houseSummary>div{background:var(--soft);border-radius:12px;padding:13px;display:grid;gap:6px}.houseSummary small,.houseNote{color:var(--muted);font-size:12px}.houseSummary strong{font-size:22px;color:var(--green)}.houseGroupTitle{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0 2px;font-weight:900}.houseGroupTitle small{color:var(--muted);font-weight:650}.houseNote{line-height:1.6}.houseSummary strong.negative{color:var(--red)}@media(max-width:620px){#apartmentBudget{display:block!important}.houseSummary{grid-template-columns:1fr}.apartmentRows{grid-template-columns:1fr}.apartmentRow{grid-template-columns:minmax(0,1fr) 85px 77px 69px 16px;gap:4px;padding:8px}.apartmentRowEmoji{display:none}.apartmentBody{padding:10px}.apartmentRowAmount input{padding-right:17px}.apartmentRowAmount span{right:5px}.apartmentMonthly strong{font-size:11px}}body.forceMobile #apartmentBudget{display:block!important}body.forceMobile .houseSummary{grid-template-columns:1fr}body.forceMobile .apartmentRows{grid-template-columns:1fr}
  .householdSummary{grid-template-columns:repeat(4,minmax(0,1fr))}.houseHousing{grid-template-columns:repeat(2,minmax(0,1fr))}.houseHousing a{font-size:12px;color:var(--green)}@media(max-width:620px){#householdBudget{display:block!important}.householdSummary,.houseHousing{grid-template-columns:1fr}}body.forceMobile #householdBudget{display:block!important}body.forceMobile .householdSummary,body.forceMobile .houseHousing{grid-template-columns:1fr}
  .compactHouseSummary{align-items:stretch;gap:8px;margin-bottom:12px}.compactHouseSummary>div{display:flex;flex-direction:column;justify-content:center;gap:5px;padding:12px 14px;min-width:0}.compactHouseSummary strong{font-size:clamp(18px,1.55vw,24px);font-variant-numeric:tabular-nums}.compactHouseSummary .houseBalanceTile{background:#e2eee3;border:1px solid #c9ddcb}.houseBreakdown{display:grid;gap:3px;font-size:11px;color:var(--muted);margin-top:3px}.houseBreakdown>a,.houseBreakdown>span{display:flex;justify-content:space-between;align-items:baseline;gap:6px;flex-wrap:wrap;color:inherit}.houseBreakdown>a{text-decoration:none}.houseBreakdown>a:hover{text-decoration:underline;color:var(--green)}.houseBreakdown>*>span{font-weight:750;color:var(--ink);white-space:nowrap}.compactHouseSummary .houseBalanceTile:has(.negative){background:#fbeceb;border-color:#e8c1bf}@media(max-width:850px){.compactHouseSummary{grid-template-columns:repeat(2,minmax(0,1fr))}}body.forceMobile .compactHouseSummary{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:350px){.compactHouseSummary,body.forceMobile .compactHouseSummary{grid-template-columns:1fr}}
+/* Fortuna V6R1 — plafonds indicatifs */
+.v6WeekLimits{margin-top:14px}.v6WeekLimits h3{margin:0 0 8px;font-size:12px;color:var(--muted)}
+.v6BudgetGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.v6BudgetCard{display:grid;gap:4px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:11px;min-width:0}.v6BudgetCard strong{font-size:11px;white-space:nowrap}.v6LimitTrack{height:4px;background:#e8eee9;display:block;overflow:hidden;border-radius:20px;grid-column:1/-1}.v6LimitTrack i{height:100%;display:block;border-radius:20px}.v6Legend{display:grid;gap:4px}.v6Legend .legendRow{font-size:11px;gap:5px}.v6Legend strong{white-space:nowrap;font-size:11px}.v6MobileBudget{display:flex;justify-content:space-between;gap:8px;margin:10px 0;padding:12px;border:1px solid var(--line);border-radius:12px;background:white;font-size:12px}.v6MobileBudget strong{display:block;font-size:17px}.v6MobileCap{display:block;font-size:10px;font-weight:650;color:var(--muted);white-space:nowrap}.mobileCatRow .v6LimitTrack{margin-top:2px}.v6BudgetCard .negative,.v6Legend .negative,.v6MobileBudget .negative,.mobileCatValue.negative{color:#b84040!important}
+@media(min-width:1000px){.v6WeekLimits .v6BudgetGrid{grid-template-columns:repeat(9,minmax(0,1fr))}}
+@media(max-width:620px){.v6BudgetGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
 <div class="app">
-<header class="topbar"><div class="brand"><div class="brandIcon">🏛️</div><div><h1>Fortuna</h1><div class="version">V5R7</div></div></div><div class="topActions"><div id="syncStatus" class="sync"><span class="dot"></span><span>Local</span></div><button id="syncBtn" class="btn small" onclick="manualSync()" title="Synchroniser">↻</button><button id="phoneViewBtn" class="btn small" onclick="togglePhoneView()">Vue téléphone</button><button id="googleBtn" class="btn small" onclick="googleLogin()">Google</button><button id="logoutBtn" class="btn small hidden" onclick="googleLogout()">Déconnexion</button><button class="btn small exportBtn" onclick="exportJSON()">JSON</button><button class="btn small exportBtn" onclick="exportCSV()">CSV</button></div></header>
+<header class="topbar"><div class="brand"><div class="brandIcon">🏛️</div><div><h1>Fortuna</h1><div class="version">V6R1</div></div></div><div class="topActions"><div id="syncStatus" class="sync"><span class="dot"></span><span>Local</span></div><button id="syncBtn" class="btn small" onclick="manualSync()" title="Synchroniser">↻</button><button id="phoneViewBtn" class="btn small" onclick="togglePhoneView()">Vue téléphone</button><button id="googleBtn" class="btn small" onclick="googleLogin()">Google</button><button id="logoutBtn" class="btn small hidden" onclick="googleLogout()">Déconnexion</button><button class="btn small exportBtn" onclick="exportJSON()">JSON</button><button class="btn small exportBtn" onclick="exportCSV()">CSV</button></div></header>
 <section id="mobileHome" class="mobileSimple">
   <div class="mobilePeriodTabs">
     <button id="mpDay" class="mobilePeriodBtn active" onclick="setMobilePeriod('day')">Jour</button>
@@ -755,7 +760,7 @@ body.forceMobile .apartmentBudget,body.forceMobile .financeGrid{display:none!imp
       <button class="mobileAddRound" onclick="openMobileAdd()" aria-label="Ajouter une dépense">＋</button>
     </div>
   </div>
-  <div id="mobileCatList" class="mobileCatList"></div>
+  <div id="mobileBudgetSummary" class="v6MobileBudget"></div><div id="mobileCatList" class="mobileCatList"></div>
 </section>
 
 <div class="desktopShell desktopOnly">
@@ -768,7 +773,7 @@ body.forceMobile .apartmentBudget,body.forceMobile .financeGrid{display:none!imp
     </div>
     <div class="monthTopMetrics">
       <div class="monthTopMetric monthExpense"><span>Dépenses du mois</span><strong id="mExpenses">0 €</strong><small id="mExpenseCount">0 dépense</small></div>
-      <div class="monthTopMetric"><span>Budget du mois</span><strong id="mBudget">0 €</strong><small>30 € semaine · 20 € weekend</small></div>
+      <div class="monthTopMetric"><span>Budget du mois</span><strong id="mBudget">0 €</strong><small><span id="mDailyBudget">Budget journalier</span></small></div>
       <div class="monthTopMetric monthBalance"><span>Reste à date</span><strong id="mRemaining">0 €</strong><small id="mRemainingSub">budget cumulé − dépenses</small></div>
     </div>
   </section>
@@ -785,7 +790,7 @@ body.forceMobile .apartmentBudget,body.forceMobile .financeGrid{display:none!imp
         <button type="button" class="btn small weekArrowLarge" onclick="shiftWeek(1)" aria-label="Semaine suivante">›</button>
       </div>
     </div>
-    <div class="cardBody"><div id="weekGrid" class="weekGrid"></div></div>
+    <div class="cardBody"><div id="weekGrid" class="weekGrid"></div><div class="v6WeekLimits"><h3>Plafonds indicatifs · semaine</h3><div id="weekCategoryLimits"></div></div></div>
   </section>
   <main class="desktopCenter" aria-label="Graphiques du mois">
     <section class="section" id="weightedTrend">
@@ -872,13 +877,17 @@ body.forceMobile .apartmentBudget,body.forceMobile .financeGrid{display:none!imp
 </section>
 </div>
 <div id="expenseBackdrop" class="expenseBackdrop" onclick="if(event.target===this)closeExpenseModal()"><div class="expenseDialog" role="dialog" aria-modal="true" aria-labelledby="expenseDialogTitle"><section class="railAdd" id="add"><div class="card"><div class="cardHead"><div><h2 id="expenseDialogTitle">Ajouter une dépense</h2><span id="editBadge" class="hidden">Modification</span></div><button type="button" class="expenseClose" aria-label="Fermer" onclick="closeExpenseModal()">×</button></div><div class="cardBody"><input type="hidden" id="editId"><input type="hidden" id="editOriginalType"><div class="formGrid"><div class="field"><label id="labelCaption">Libellé</label><input id="entryLabel" placeholder="Ex. Restaurant, essence…" autocomplete="off"></div><div class="field"><label>Montant</label><input id="entryAmount" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0,00"></div><div id="categoryField" class="field"><label>Catégorie</label><select id="entryCategory" class="categorySelectHidden"></select><div id="entryCategoryPictos" class="categoryPictos">
-<button type="button" class="categoryPicto active" style="--cat:#2563EB" data-cat="Travail" onclick="chooseCategory('entry','Travail')"><span class="categoryPictoIcon">💼</span><span class="categoryPictoName">Travail</span></button>
+<button type="button" class="categoryPicto active" style="--cat:#2563EB" data-cat="Self" onclick="chooseCategory('entry','Self')"><span class="categoryPictoIcon">🍴</span><span class="categoryPictoName">Self</span></button>
+<button type="button" class="categoryPicto" style="--cat:#0E7490" data-cat="Métro" onclick="chooseCategory('entry','Métro')"><span class="categoryPictoIcon">🚇</span><span class="categoryPictoName">Métro</span></button>
 <button type="button" class="categoryPicto" style="--cat:#16A34A" data-cat="Course" onclick="chooseCategory('entry','Course')"><span class="categoryPictoIcon">🛒</span><span class="categoryPictoName">Course</span></button>
-<button type="button" class="categoryPicto" style="--cat:#9333EA" data-cat="Création" onclick="chooseCategory('entry','Création')"><span class="categoryPictoIcon">🎨</span><span class="categoryPictoName">Création</span></button>
-<button type="button" class="categoryPicto" style="--cat:#9333EA" data-cat="Tylice" onclick="chooseCategory('entry','Tylice')"><span class="categoryPictoIcon">🎨</span><span class="categoryPictoName">Tylice</span></button>
-<button type="button" class="categoryPicto" style="--cat:#EA580C" data-cat="Soirée" onclick="chooseCategory('entry','Soirée')"><span class="categoryPictoIcon">🍸</span><span class="categoryPictoName">Soirée</span></button>
-<button type="button" class="categoryPicto" style="--cat:#0891B2" data-cat="Weekend" onclick="chooseCategory('entry','Weekend')"><span class="categoryPictoIcon">🏕️</span><span class="categoryPictoName">Weekend</span></button>
-<button type="button" class="categoryPicto" style="--cat:#64748B" data-cat="Autre" onclick="chooseCategory('entry','Autre')"><span class="categoryPictoIcon">•••</span><span class="categoryPictoName">Autre</span></button>
+<button type="button" class="categoryPicto" style="--cat:#9333EA" data-cat="Loisirs" onclick="chooseCategory('entry','Loisirs')"><span class="categoryPictoIcon">🎨</span><span class="categoryPictoName">Loisirs</span></button>
+<button type="button" class="categoryPicto" style="--cat:#DB2777" data-cat="Vêtements" onclick="chooseCategory('entry','Vêtements')"><span class="categoryPictoIcon">👕</span><span class="categoryPictoName">Vêtements</span></button>
+<button type="button" class="categoryPicto" style="--cat:#64748B" data-cat="Autres" onclick="chooseCategory('entry','Autres')"><span class="categoryPictoIcon">•••</span><span class="categoryPictoName">Autres</span></button>
+<button type="button" class="categoryPicto" style="--cat:#EA580C" data-cat="Sorties" onclick="chooseCategory('entry','Sorties')"><span class="categoryPictoIcon">🍸</span><span class="categoryPictoName">Sorties</span></button>
+<button type="button" class="categoryPicto" style="--cat:#A16207" data-cat="Entretien" onclick="chooseCategory('entry','Entretien')"><span class="categoryPictoIcon">🧴</span><span class="categoryPictoName">Entretien</span></button>
+<button type="button" class="categoryPicto" style="--cat:#0891B2" data-cat="Vacances" onclick="chooseCategory('entry','Vacances')"><span class="categoryPictoIcon">✈️</span><span class="categoryPictoName">Vacances</span></button>
+<button type="button" class="categoryPicto hidden" style="--cat:#8052c8" data-cat="Tylice" onclick="chooseCategory('entry','Tylice')"><span class="categoryPictoIcon">🟣</span><span class="categoryPictoName">Tylice</span></button>
+
 </div></div></div><div class="dateRow"><div class="field"><label>Date</label><div class="datePicker"><input id="entryDate" type="date"><button type="button" class="datePickerBtn" onclick="openDatePicker('entryDate')" aria-label="Ouvrir le calendrier">📅</button></div></div></div><div class="submitRow"><button id="cancelEdit" class="btn hidden" onclick="cancelEdit()">Annuler</button><button id="saveEntry" class="btn primary" onclick="saveEntry()">Ajouter la dépense</button></div></div></div></section></div></div>
 <nav class="bottomNav"><a href="#dashboard"><span>⌂</span>Accueil</a><a href="#add" onclick="event.preventDefault();openExpenseModal(selectedEntryDate)"><span>＋</span>Ajouter</a><a href="#history"><span>▦</span>Semaine</a><a href="#weightedTrend"><span>◔</span>Budget</a></nav><div id="toast" class="toast"></div>
 
@@ -889,13 +898,17 @@ body.forceMobile .apartmentBudget,body.forceMobile .financeGrid{display:none!imp
     <div class="mobileAddGrid">
       <div class="mobileAddField"><label>Montant</label><input id="mobileAmount" type="number" min="0" step="0.01" inputmode="decimal" placeholder="0,00 €"></div>
       <div class="mobileAddField full"><label>Catégorie</label><select id="mobileCategory" class="categorySelectHidden"></select><div id="mobileCategoryPictos" class="categoryPictos mobileCategoryPictos">
-<button type="button" class="categoryPicto active" style="--cat:#2563EB" data-cat="Travail" onclick="chooseCategory('mobile','Travail')"><span class="categoryPictoIcon">💼</span><span class="categoryPictoName">Travail</span></button>
+<button type="button" class="categoryPicto active" style="--cat:#2563EB" data-cat="Self" onclick="chooseCategory('mobile','Self')"><span class="categoryPictoIcon">🍴</span><span class="categoryPictoName">Self</span></button>
+<button type="button" class="categoryPicto" style="--cat:#0E7490" data-cat="Métro" onclick="chooseCategory('mobile','Métro')"><span class="categoryPictoIcon">🚇</span><span class="categoryPictoName">Métro</span></button>
 <button type="button" class="categoryPicto" style="--cat:#16A34A" data-cat="Course" onclick="chooseCategory('mobile','Course')"><span class="categoryPictoIcon">🛒</span><span class="categoryPictoName">Course</span></button>
-<button type="button" class="categoryPicto" style="--cat:#9333EA" data-cat="Création" onclick="chooseCategory('mobile','Création')"><span class="categoryPictoIcon">🎨</span><span class="categoryPictoName">Création</span></button>
-<button type="button" class="categoryPicto" style="--cat:#9333EA" data-cat="Tylice" onclick="chooseCategory('mobile','Tylice')"><span class="categoryPictoIcon">🎨</span><span class="categoryPictoName">Tylice</span></button>
-<button type="button" class="categoryPicto" style="--cat:#EA580C" data-cat="Soirée" onclick="chooseCategory('mobile','Soirée')"><span class="categoryPictoIcon">🍸</span><span class="categoryPictoName">Soirée</span></button>
-<button type="button" class="categoryPicto" style="--cat:#0891B2" data-cat="Weekend" onclick="chooseCategory('mobile','Weekend')"><span class="categoryPictoIcon">🏕️</span><span class="categoryPictoName">Weekend</span></button>
-<button type="button" class="categoryPicto" style="--cat:#64748B" data-cat="Autre" onclick="chooseCategory('mobile','Autre')"><span class="categoryPictoIcon">•••</span><span class="categoryPictoName">Autre</span></button>
+<button type="button" class="categoryPicto" style="--cat:#9333EA" data-cat="Loisirs" onclick="chooseCategory('mobile','Loisirs')"><span class="categoryPictoIcon">🎨</span><span class="categoryPictoName">Loisirs</span></button>
+<button type="button" class="categoryPicto" style="--cat:#DB2777" data-cat="Vêtements" onclick="chooseCategory('mobile','Vêtements')"><span class="categoryPictoIcon">👕</span><span class="categoryPictoName">Vêtements</span></button>
+<button type="button" class="categoryPicto" style="--cat:#64748B" data-cat="Autres" onclick="chooseCategory('mobile','Autres')"><span class="categoryPictoIcon">•••</span><span class="categoryPictoName">Autres</span></button>
+<button type="button" class="categoryPicto" style="--cat:#EA580C" data-cat="Sorties" onclick="chooseCategory('mobile','Sorties')"><span class="categoryPictoIcon">🍸</span><span class="categoryPictoName">Sorties</span></button>
+<button type="button" class="categoryPicto" style="--cat:#A16207" data-cat="Entretien" onclick="chooseCategory('mobile','Entretien')"><span class="categoryPictoIcon">🧴</span><span class="categoryPictoName">Entretien</span></button>
+<button type="button" class="categoryPicto" style="--cat:#0891B2" data-cat="Vacances" onclick="chooseCategory('mobile','Vacances')"><span class="categoryPictoIcon">✈️</span><span class="categoryPictoName">Vacances</span></button>
+<button type="button" class="categoryPicto hidden" style="--cat:#8052c8" data-cat="Tylice" onclick="chooseCategory('mobile','Tylice')"><span class="categoryPictoIcon">🟣</span><span class="categoryPictoName">Tylice</span></button>
+
 </div></div>
       <div class="mobileAddField full"><label>Libellé</label><input id="mobileLabel" placeholder="Ex. Courses, restaurant…" autocomplete="off"></div>
       <div class="mobileAddField full"><label>Date</label><div class="datePicker"><input id="mobileDate" type="date"><button type="button" class="datePickerBtn" onclick="openDatePicker('mobileDate')" aria-label="Ouvrir le calendrier">📅</button></div></div>
@@ -960,26 +973,23 @@ body.forceMobile .apartmentBudget,body.forceMobile .financeGrid{display:none!imp
   </div>
 </div>
 <script>
-const CATEGORIES=["Travail","Course","Création","Tylice","Soirée","Weekend","Autre"],COLORS={Travail:"#2563EB",Course:"#16A34A",Création:"#9333EA",Tylice:"#8052c8",Soirée:"#EA580C",Weekend:"#0891B2",Autre:"#64748B"},STORAGE_KEY="fortunaV1",DIRTY_KEY="fortunaV1Dirty";let data=loadData(),selectedMonth=new Date(),weekStart=startOfWeek(new Date()),trendComparisonMonths=0,entryType="expense",selectedEntryDate=localDate(),firebaseUser=null,syncTimer=null,syncInProgress=false,detailContext=null,mobilePeriod="day",mobileAnchor=new Date(),mobileDetailCategory=null;selectedMonth.setDate(1);
-function freshData(){return{version:507,updatedAt:new Date(0).toISOString(),expenses:[],futureExpenses:[],tyliceExpenses:[],tyliceProjects:[],tyliceResetV4R6:true,incomes:[]}}
+const CATEGORIES=["Self","Métro","Course","Loisirs","Vêtements","Autres","Sorties","Entretien","Vacances"],COLORS={"Self":"#2563EB","Métro":"#0E7490","Course":"#16A34A","Loisirs":"#9333EA","Vêtements":"#DB2777","Autres":"#64748B","Sorties":"#EA580C","Entretien":"#A16207","Vacances":"#0891B2","Tylice":"#8052c8"},CATEGORY_ICONS={"Self":"🍴","Métro":"🚇","Course":"🛒","Loisirs":"🎨","Vêtements":"👕","Autres":"•••","Sorties":"🍸","Entretien":"🧴","Vacances":"✈️","Tylice":"🟣"},STORAGE_KEY="fortunaV1",DIRTY_KEY="fortunaV1Dirty";let data=loadData(),selectedMonth=new Date(),weekStart=startOfWeek(new Date()),trendComparisonMonths=0,entryType="expense",selectedEntryDate=localDate(),firebaseUser=null,syncTimer=null,syncInProgress=false,detailContext=null,mobilePeriod="day",mobileAnchor=new Date(),mobileDetailCategory=null;selectedMonth.setDate(1);
+function freshData(){return{version:601,updatedAt:new Date(0).toISOString(),expenses:[],futureExpenses:[],tyliceExpenses:[],tyliceProjects:[],tyliceResetV4R6:true,incomes:[]}}
+function canonicalCategory(value){
+ const key=String(value||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z]/g,"");
+ const aliases={travail:"Self",self:"Self",metro:"Métro",course:"Course",courses:"Course",creation:"Loisirs",loisir:"Loisirs",loisirs:"Loisirs",vetement:"Vêtements",vetements:"Vêtements",autre:"Autres",autres:"Autres",soiree:"Sorties",soirees:"Sorties",sortie:"Sorties",sorties:"Sorties",entretien:"Entretien",weekend:"Vacances",vacance:"Vacances",vacances:"Vacances",tylice:"Loisirs"};
+ return aliases[key]||"Autres";
+}
 function normalizeTylice(d){
  if(!d||!Array.isArray(d.expenses))return d;
  d.tyliceExpenses=Array.isArray(d.tyliceExpenses)?d.tyliceExpenses:[];d.tyliceProjects=Array.isArray(d.tyliceProjects)?d.tyliceProjects:[];
- // Migration unique : restaurer les anciennes écritures dans Création,
- // sans repeupler Tylice lors des prochains chargements.
  if(!d.tyliceResetV4R6){
    const known=new Set(d.expenses.map(x=>String(x.id)));
-   for(const x of d.tyliceExpenses.concat(d.expenses.filter(x=>x.category==="Tylice"))){
-     if(!known.has(String(x.id))||x.category==="Tylice"){
-       if(!known.has(String(x.id)))d.expenses.push({...x,category:"Création"});
-       else {const original=d.expenses.find(y=>String(y.id)===String(x.id));if(original)original.category="Création"}
-       known.add(String(x.id));
-     }
-   }
-   d.tyliceExpenses=[];
-   d.tyliceResetV4R6=true;
-   d.updatedAt=new Date().toISOString();
+   for(const x of d.tyliceExpenses){if(!known.has(String(x.id))){d.expenses.push({...x,category:"Loisirs"});known.add(String(x.id));}}
+   d.tyliceExpenses=[];d.tyliceResetV4R6=true;
  }
+ d.expenses=d.expenses.map(x=>({...x,category:canonicalCategory(x.category)}));
+ d.tyliceExpenses=d.tyliceExpenses.map(x=>({...x,category:"Tylice"}));
  return d;
 }
 function allExpenseItems(){return data.expenses.concat(data.tyliceExpenses||[])}
@@ -992,16 +1002,16 @@ function renderTylice(){
  el.innerHTML=list.length?list.map(x=>'<div class="tyliceRow"><span class="tyliceDesc">'+esc(x.label)+'<small>'+esc(x.date)+'</small></span><button type="button" class="mobileExpenseEdit" title="Modifier" aria-label="Modifier '+esc(x.label)+'" data-id="'+esc(x.id)+'" onclick="editItem(\'expense\',this.dataset.id)">✏️</button><strong>'+money(x.amount)+'</strong></div>').join(""):'<div class="empty">Aucune dépense Tylice.</div>';
 }
 function addTylice(){if(document.body.classList.contains("forceMobile")||window.matchMedia("(max-width:620px)").matches){openMobileAdd(localDate());chooseCategory("mobile","Tylice")}else{openExpenseModal(localDate());chooseCategory("entry","Tylice")}}
-function loadData(){try{const x=JSON.parse(localStorage.getItem(STORAGE_KEY)||"null");if(x&&Array.isArray(x.expenses)&&Array.isArray(x.incomes)){const migrated=!x.tyliceResetV4R6;const result=normalizeTylice(x);if(migrated){localStorage.setItem(STORAGE_KEY,JSON.stringify(result));localStorage.setItem(DIRTY_KEY,"1")}return result}}catch(e){}return freshData()}function markAndSave(){normalizeTylice(data);data.version=507;data.updatedAt=new Date().toISOString();localStorage.setItem(STORAGE_KEY,JSON.stringify(data));localStorage.setItem(DIRTY_KEY,"1");renderAll();scheduleCloud()}function saveRemoteCopy(remote){data=normalizeTylice(remote);data.version=507;localStorage.setItem(STORAGE_KEY,JSON.stringify(data));localStorage.removeItem(DIRTY_KEY);renderAll()}function money(n){return new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR",maximumFractionDigits:2}).format(Number(n)||0)}function localDate(d=new Date()){const x=new Date(d.getTime()-d.getTimezoneOffset()*60000);return x.toISOString().slice(0,10)}function parseLocal(s){const[a,b,c]=String(s).split("-").map(Number);return new Date(a,b-1,c)}function uid(){return crypto?.randomUUID?.()||("f"+Date.now()+Math.random().toString(16).slice(2))}function esc(s){return String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]))}function monthKey(d){return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}`}function itemMonth(x){return String(x.date||"").slice(0,7)}function toast(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._x);t._x=setTimeout(()=>t.classList.remove("show"),1800)}function setSync(text,state=""){const el=document.getElementById("syncStatus");el.className=`sync ${state}`;el.querySelector("span:last-child").textContent=text}function startOfWeek(d){const x=new Date(d.getFullYear(),d.getMonth(),d.getDate()),day=x.getDay()||7;x.setDate(x.getDate()-day+1);x.setHours(0,0,0,0);return x}function addDays(d,n){const x=new Date(d);x.setDate(x.getDate()+n);return x}function sum(a){return a.reduce((s,x)=>s+Number(x.amount||0),0)}
+function loadData(){try{const x=JSON.parse(localStorage.getItem(STORAGE_KEY)||"null");if(x&&Array.isArray(x.expenses)&&Array.isArray(x.incomes)){const result=normalizeTylice(x);localStorage.setItem(STORAGE_KEY,JSON.stringify(result));return result}}catch(e){}return freshData()}function markAndSave(){normalizeTylice(data);data.version=601;data.updatedAt=new Date().toISOString();localStorage.setItem(STORAGE_KEY,JSON.stringify(data));localStorage.setItem(DIRTY_KEY,"1");renderAll();scheduleCloud()}function saveRemoteCopy(remote){data=normalizeTylice(remote);data.version=601;localStorage.setItem(STORAGE_KEY,JSON.stringify(data));localStorage.removeItem(DIRTY_KEY);renderAll()}function money(n){return new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR",maximumFractionDigits:2}).format(Number(n)||0)}function localDate(d=new Date()){const x=new Date(d.getTime()-d.getTimezoneOffset()*60000);return x.toISOString().slice(0,10)}function parseLocal(s){const[a,b,c]=String(s).split("-").map(Number);return new Date(a,b-1,c)}function uid(){return crypto?.randomUUID?.()||("f"+Date.now()+Math.random().toString(16).slice(2))}function esc(s){return String(s??"").replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]))}function monthKey(d){return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}`}function itemMonth(x){return String(x.date||"").slice(0,7)}function toast(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");clearTimeout(t._x);t._x=setTimeout(()=>t.classList.remove("show"),1800)}function setSync(text,state=""){const el=document.getElementById("syncStatus");el.className=`sync ${state}`;el.querySelector("span:last-child").textContent=text}function startOfWeek(d){const x=new Date(d.getFullYear(),d.getMonth(),d.getDate()),day=x.getDay()||7;x.setDate(x.getDate()-day+1);x.setHours(0,0,0,0);return x}function addDays(d,n){const x=new Date(d);x.setDate(x.getDate()+n);return x}function sum(a){return a.reduce((s,x)=>s+Number(x.amount||0),0)}
 function openDatePicker(id){const el=document.getElementById(id);if(!el)return;try{el.showPicker?el.showPicker():el.focus()}catch(_){el.focus()}}
 function chooseCategory(target,category){const select=document.getElementById(target==="mobile"?"mobileCategory":"entryCategory");if(select)select.value=category;syncCategoryPicker(target,category)}
-function syncCategoryPicker(target,category){const box=document.getElementById(target==="mobile"?"mobileCategoryPictos":"entryCategoryPictos");if(!box)return;box.querySelectorAll(".categoryPicto").forEach(b=>b.classList.toggle("active",b.dataset.cat===category))}
+function syncCategoryPicker(target,category){const box=document.getElementById(target==="mobile"?"mobileCategoryPictos":"entryCategoryPictos");if(!box)return;box.querySelectorAll(".categoryPicto").forEach(b=>{b.classList.toggle("active",b.dataset.cat===category);if(b.dataset.cat==="Tylice")b.classList.toggle("hidden",category!=="Tylice")})}
 function init(){document.getElementById("entryDate").value=localDate();document.getElementById("mobileDate").value=localDate();document.addEventListener("keydown",expenseModalEscape);document.getElementById("entryDate").addEventListener("change",e=>{selectedEntryDate=e.target.value;renderWeek()});const cats=document.getElementById("entryCategory"),mc=document.getElementById("mobileCategory"),qc=document.getElementById("quickCategory");
-const icons={Travail:"💼",Course:"🛒",Tylice:"🎨",Soirée:"🍸",Weekend:"🏕️",Autre:"•••"};
-CATEGORIES.forEach(c=>{cats.add(new Option(c,c));mc.add(new Option(c,c));qc.add(new Option(c,c))});
+const icons=CATEGORY_ICONS;
+CATEGORIES.forEach(c=>{cats.add(new Option(c,c));mc.add(new Option(c,c));qc.add(new Option(c,c))});cats.add(new Option("Tylice","Tylice"));mc.add(new Option("Tylice","Tylice"));
 document.getElementById("quickCategoryPictos").innerHTML=CATEGORIES.map(c=>`<button type="button" class="categoryPicto" style="--cat:${COLORS[c]}" data-cat="${c}"><span class="categoryPictoIcon">${icons[c]}</span><span class="categoryPictoName">${c}</span></button>`).join("");
 document.querySelectorAll("#quickCategoryPictos .categoryPicto").forEach(button=>button.addEventListener("click",()=>syncQuickCategory(button.dataset.cat)));
-cats.value="Travail";mc.value="Travail";qc.value="Travail";syncCategoryPicker("entry","Travail");syncCategoryPicker("mobile","Travail");syncQuickCategory("Travail");renderAll()}function shiftMonth(n){selectedMonth=new Date(selectedMonth.getFullYear(),selectedMonth.getMonth()+n,1);renderDashboard();renderCategory();renderWeightedTrend()}function shiftWeek(n){weekStart=addDays(weekStart,n*7);renderWeek()}function goCurrentWeek(){weekStart=startOfWeek(new Date());renderWeek()}function setEntryType(){
+cats.value="Self";mc.value="Self";qc.value="Self";syncCategoryPicker("entry","Self");syncCategoryPicker("mobile","Self");syncQuickCategory("Self");renderAll()}function shiftMonth(n){selectedMonth=new Date(selectedMonth.getFullYear(),selectedMonth.getMonth()+n,1);renderDashboard();renderCategory();renderWeightedTrend()}function shiftWeek(n){weekStart=addDays(weekStart,n*7);renderWeek()}function goCurrentWeek(){weekStart=startOfWeek(new Date());renderWeek()}function setEntryType(){
   entryType="expense";
   document.getElementById("categoryField").classList.remove("hidden");
   document.getElementById("labelCaption").textContent="Libellé";
@@ -1010,7 +1020,7 @@ cats.value="Travail";mc.value="Travail";qc.value="Travail";syncCategoryPicker("e
 }
 function openExpenseModal(date=selectedEntryDate,editing=false){
   if(document.body.classList.contains("forceMobile")||window.matchMedia("(max-width:620px)").matches){openMobileAdd(date,editing?document.getElementById("editId").value:"");return}
-  if(!editing)cancelEdit();
+  if(!editing){cancelEdit();chooseCategory("entry","Self")}
   selectedEntryDate=date;
   document.getElementById("entryDate").value=date;
   document.getElementById("expenseDialogTitle").textContent=editing?"Modifier la dépense":"Ajouter une dépense";
@@ -1032,7 +1042,7 @@ else if(document.getElementById("detailBackdrop").classList.contains("open"))clo
 function saveEntry(){
   const label=document.getElementById("entryLabel").value.trim(),amount=Number(document.getElementById("entryAmount").value),date=document.getElementById("entryDate").value,editId=document.getElementById("editId").value;
   if(!label||!Number.isFinite(amount)||amount<=0||!date){alert("Renseigne un libellé, un montant supérieur à 0 et une date.");return}
-  const item={id:editId||uid(),label,amount:Math.round(amount*100)/100,date,category:document.getElementById("entryCategory").value||"Autre"};
+  const item={id:editId||uid(),label,amount:Math.round(amount*100)/100,date,category:document.getElementById("entryCategory").value||"Autres"};
   storeExpense(item);
   selectedEntryDate=date;
   selectedMonth=new Date(Number(date.slice(0,4)),Number(date.slice(5,7))-1,1);
@@ -1052,8 +1062,8 @@ function editItem(type,id){
   document.getElementById("entryLabel").value=x.label;
   document.getElementById("entryAmount").value=x.amount;
   document.getElementById("entryDate").value=x.date;
-  document.getElementById("entryCategory").value=x.category||"Autre";
-  syncCategoryPicker("entry",x.category||"Autre");
+  document.getElementById("entryCategory").value=x.category||"Autres";
+  syncCategoryPicker("entry",x.category||"Autres");
   document.getElementById("editBadge").classList.remove("hidden");
   document.getElementById("cancelEdit").classList.remove("hidden");
   document.getElementById("saveEntry").textContent="Enregistrer";
@@ -1143,7 +1153,7 @@ const SAVINGS_FIELDS=[
  ["youngSavings","Livret Jeune","🌱"],
  ["savingsBook","Compte sur Livret","📗"],
  ["housingSavings","Épargne Logement","🏡"],
- ["other","Autre","＋"]
+ ["other","Autres","＋"]
 ];
 const BANK_KEYS=["qonto","checking","youngSavings","savingsBook","housingSavings"];
 function savingAmount(key){
@@ -1248,12 +1258,27 @@ function deleteFuture(id){if(!confirm("Supprimer cette prévision ?"))return;dat
 function payFuture(id){
  const p=futureItems().find(x=>String(x.id)===String(id));if(!p)return;
  if(!confirm("Marquer « "+p.label+" » comme payée ? Elle sera enregistrée aujourd’hui."))return;
- storeExpense({id:uid(),label:p.label,amount:p.amount,date:localDate(),category:"Autre"});
+ storeExpense({id:uid(),label:p.label,amount:p.amount,date:localDate(),category:"Autres"});
  data.futureExpenses=futureItems().filter(x=>String(x.id)!==String(id));markAndSave();toast("Dépense comptabilisée");
 }
-function renderAll(){renderTylice();renderDashboard();renderCategory();renderWeek();renderWeightedTrend();renderApartmentBudget();renderSavings();renderExpected();renderFuture();renderMobileSimple();if(mobileDetailCategory)renderMobileCategoryDetails()}function monthData(offset=0){const d=new Date(selectedMonth.getFullYear(),selectedMonth.getMonth()+offset,1),k=monthKey(d);return{expenses:data.expenses.filter(x=>itemMonth(x)===k),incomes:data.incomes.filter(x=>itemMonth(x)===k)}}function monthBudget(year,month,lastDay=null){const days=new Date(year,month+1,0).getDate(),end=lastDay===null?days:Math.max(0,Math.min(days,lastDay));let total=0;for(let d=1;d<=end;d++){const date=new Date(year,month,d),weekend=date.getDay()===0||date.getDay()===6;total+=weekend?20:30}return total}
-function renderDashboard(){const m=monthData(),ex=sum(m.expenses),y=selectedMonth.getFullYear(),mo=selectedMonth.getMonth(),fullBudget=monthBudget(y,mo),today=new Date(),monthStart=new Date(y,mo,1),monthEnd=new Date(y,mo+1,0);let cutoffDay=0;if(monthEnd<new Date(today.getFullYear(),today.getMonth(),today.getDate()))cutoffDay=monthEnd.getDate();else if(monthStart<=today&&today<=monthEnd)cutoffDay=today.getDate();const cutoffKey=cutoffDay?localDate(new Date(y,mo,cutoffDay)):"",spentToDate=cutoffDay?sum(m.expenses.filter(x=>x.date<=cutoffKey)):0,budgetToDate=monthBudget(y,mo,cutoffDay),remaining=budgetToDate-spentToDate;document.getElementById("monthTitle").textContent=selectedMonth.toLocaleDateString("fr-FR",{month:"long",year:"numeric"});document.getElementById("mExpenses").textContent=money(ex);document.getElementById("mExpenseCount").textContent=`${m.expenses.length} dépense${m.expenses.length>1?"s":""}`;document.getElementById("mBudget").textContent=money(fullBudget);document.getElementById("mRemaining").textContent=money(remaining);document.getElementById("mRemaining").style.color=remaining<0?"var(--red)":"var(--green)";document.getElementById("mRemainingSub").textContent=cutoffDay?`au ${new Date(y,mo,cutoffDay).toLocaleDateString("fr-FR",{day:"numeric",month:"short"})}`:"mois à venir"}
-function renderCategory(){const m=monthData(),tot=sum(m.expenses);if(!tot){document.getElementById("categoryChart").innerHTML='<div class="empty">Aucune dépense ce mois-ci.</div>';return}const vals=CATEGORIES.map(c=>({c,v:sum(m.expenses.filter(x=>(x.category||"Autre")===c))})).filter(x=>x.v>0),r=73,circ=2*Math.PI*r;let off=0;const rings=vals.map(x=>{const len=x.v/tot*circ,s=`<circle cx="95" cy="95" r="${r}" fill="none" stroke="${COLORS[x.c]}" stroke-width="24" stroke-dasharray="${len} ${circ-len}" stroke-dashoffset="${-off}"/>`;off+=len;return s}).join("");document.getElementById("categoryChart").innerHTML=`<div class="chartWrap"><div class="donut"><svg viewBox="0 0 190 190"><circle cx="95" cy="95" r="${r}" fill="none" stroke="#edf1ed" stroke-width="24"/>${rings}</svg><div class="donutCenter"><div><b>${money(tot)}</b><span>Dépenses</span></div></div></div><div class="legend">${vals.map(x=>`<div class="legendRow"><div class="legendLeft"><span class="swatch" style="background:${COLORS[x.c]}"></span><span>${x.c}</span></div><strong>${money(x.v)}</strong></div>`).join("")}</div></div>`}
+function renderAll(){renderTylice();renderDashboard();renderCategory();renderWeek();renderWeightedTrend();renderApartmentBudget();renderSavings();renderExpected();renderFuture();renderMobileSimple();if(mobileDetailCategory)renderMobileCategoryDetails()}function monthData(offset=0){const d=new Date(selectedMonth.getFullYear(),selectedMonth.getMonth()+offset,1),k=monthKey(d);return{expenses:data.expenses.filter(x=>itemMonth(x)===k),incomes:data.incomes.filter(x=>itemMonth(x)===k)}}function livingCategory(item){
+ const map={selfOnX:"Self",tisseoSelf:"Métro",tisseoPartner:"Métro",groceriesDaily:"Course",subscriptions:"Loisirs",clothes:"Vêtements",unexpected:"Autres",restaurants:"Sorties",household:"Entretien",holidays:"Vacances"};
+ return map[item.id]||"Autres";
+}
+function livingMonthlyBudgets(){const values=Object.fromEntries(CATEGORIES.map(c=>[c,0]));for(const item of getApartmentLines().filter(x=>x.group==="living"))values[livingCategory(item)]+=apartmentMonthlyValue(item);return values}
+function dailyLimit(date,category){const values=livingMonthlyBudgets(),monthly=category?(values[category]||0):Object.values(values).reduce((a,b)=>a+b,0);return monthly/new Date(date.getFullYear(),date.getMonth()+1,0).getDate()}
+function rangeBudget(from,to,category){let total=0;for(let d=new Date(from.getFullYear(),from.getMonth(),from.getDate());localDate(d)<=localDate(to);d=addDays(d,1))total+=dailyLimit(d,category);return total}
+function monthBudget(year,month,lastDay=null){const days=new Date(year,month+1,0).getDate(),end=lastDay===null?days:Math.max(0,Math.min(days,lastDay));return dailyLimit(new Date(year,month,1))*end}
+function budgetRows(items,from,to){return CATEGORIES.map(c=>({c,v:sum(items.filter(x=>canonicalCategory(x.category)===c)),limit:rangeBudget(from,to,c)}))}
+function budgetBar(v,limit){const pct=limit>0?Math.min(100,v/limit*100):v>0?100:0;return '<span class="v6LimitTrack"><i style="width:'+pct+'%;background:'+(v>limit?'#b84040':'var(--green)')+'"></i></span>'}
+function budgetCards(items,from,to){return '<div class="v6BudgetGrid">'+budgetRows(items,from,to).map(x=>'<div class="v6BudgetCard"><span>'+CATEGORY_ICONS[x.c]+' '+x.c+'</span><strong class="'+(x.v>x.limit?'negative':'')+'">'+money(x.v)+' / '+money(x.limit)+'</strong>'+budgetBar(x.v,x.limit)+'</div>').join("")+'</div>'}
+
+function renderDashboard(){const m=monthData(),ex=sum(m.expenses),y=selectedMonth.getFullYear(),mo=selectedMonth.getMonth(),fullBudget=monthBudget(y,mo),today=new Date(),monthStart=new Date(y,mo,1),monthEnd=new Date(y,mo+1,0);let cutoffDay=0;if(monthEnd<new Date(today.getFullYear(),today.getMonth(),today.getDate()))cutoffDay=monthEnd.getDate();else if(monthStart<=today&&today<=monthEnd)cutoffDay=today.getDate();const cutoffKey=cutoffDay?localDate(new Date(y,mo,cutoffDay)):"",spentToDate=cutoffDay?sum(m.expenses.filter(x=>x.date<=cutoffKey)):0,budgetToDate=monthBudget(y,mo,cutoffDay),remaining=budgetToDate-spentToDate;document.getElementById("monthTitle").textContent=selectedMonth.toLocaleDateString("fr-FR",{month:"long",year:"numeric"});document.getElementById("mExpenses").textContent=money(ex);document.getElementById("mExpenseCount").textContent=`${m.expenses.length} dépense${m.expenses.length>1?"s":""}`;document.getElementById("mBudget").textContent=money(fullBudget);document.getElementById("mDailyBudget").textContent=money(dailyLimit(monthStart))+" / jour";document.getElementById("mRemaining").textContent=money(remaining);document.getElementById("mRemaining").style.color=remaining<0?"var(--red)":"var(--green)";document.getElementById("mRemainingSub").textContent=cutoffDay?`au ${new Date(y,mo,cutoffDay).toLocaleDateString("fr-FR",{day:"numeric",month:"short"})}`:"mois à venir"}
+function renderCategory(){
+ const m=monthData(),tot=sum(m.expenses),from=new Date(selectedMonth.getFullYear(),selectedMonth.getMonth(),1),to=new Date(selectedMonth.getFullYear(),selectedMonth.getMonth()+1,0),vals=budgetRows(m.expenses,from,to),r=73,circ=2*Math.PI*r;let off=0;
+ const rings=vals.filter(x=>x.v>0).map(x=>{const len=tot?x.v/tot*circ:0,s='<circle cx="95" cy="95" r="'+r+'" fill="none" stroke="'+COLORS[x.c]+'" stroke-width="24" stroke-dasharray="'+len+' '+(circ-len)+'" stroke-dashoffset="'+(-off)+'"/>';off+=len;return s}).join("");
+ document.getElementById("categoryChart").innerHTML='<div class="chartWrap"><div class="donut"><svg viewBox="0 0 190 190"><circle cx="95" cy="95" r="'+r+'" fill="none" stroke="#edf1ed" stroke-width="24"/>'+rings+'</svg><div class="donutCenter"><div><b>'+money(tot)+'</b><span>Dépenses</span></div></div></div><div class="legend">'+vals.map(x=>'<div class="v6Legend"><div class="legendRow"><div class="legendLeft"><span class="swatch" style="background:'+COLORS[x.c]+'"></span><span>'+x.c+'</span></div><strong class="'+(x.v>x.limit?'negative':'')+'">'+money(x.v)+' / '+money(x.limit)+'</strong></div>'+budgetBar(x.v,x.limit)+'</div>').join("")+'</div></div>';
+}
 function selectWeekDate(date,openEditor=false){
   if(!/^\d{4}-\d{2}-\d{2}$/.test(date))return;
   selectedEntryDate=date;
@@ -1266,7 +1291,7 @@ function selectWeekDate(date,openEditor=false){
 function renderWeek(){
   const days=Array.from({length:7},(_,i)=>addDays(weekStart,i)),end=days[6],today=localDate(),sameMonth=weekStart.getMonth()===end.getMonth();
   document.getElementById("weekTitle").textContent=sameMonth?`${weekStart.getDate()} – ${end.getDate()} ${end.toLocaleDateString("fr-FR",{month:"long",year:"numeric"})}`:`${weekStart.toLocaleDateString("fr-FR",{day:"numeric",month:"short"})} – ${end.toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"})}`;
-  const dates=new Set(days.map(localDate)),weekExp=data.expenses.filter(x=>dates.has(x.date)),ex=sum(weekExp),budget=days.reduce((s,d)=>s+((d.getDay()===0||d.getDay()===6)?20:30),0),remaining=budget-ex;
+  const dates=new Set(days.map(localDate)),weekExp=data.expenses.filter(x=>dates.has(x.date)),ex=sum(weekExp),budget=rangeBudget(days[0],days[6]),remaining=budget-ex;
   const exceeded=ex>budget;
   const displayedPercent=exceeded?100:(budget>0?Math.max(0,Math.min(100,ex/budget*100)):0);
   const limitPercent=exceeded?(ex>0?100*budget/ex:0):null;
@@ -1282,9 +1307,9 @@ function renderWeek(){
         ${exceeded?`<div class="weekBudgetLimit" style="left:${limitPercent}%" title="Limite du budget : ${money(budget)}"></div>`:""}
       </div>
     </div>`;
-  document.getElementById("weekGrid").innerHTML=days.map(d=>{
-    const date=localDate(d),exp=weekExp.filter(x=>x.date===date),spent=sum(exp),weekend=d.getDay()===0||d.getDay()===6,dailyBudget=weekend?20:30,available=dailyBudget-spent,selected=date===selectedEntryDate;
-    const chips=CATEGORIES.map(c=>({c,v:sum(exp.filter(x=>(x.category||"Autre")===c))})).filter(x=>x.v>0).map(x=>`<button type="button" class="catChip" style="background:${COLORS[x.c]}" onclick="event.stopPropagation();selectWeekDate('${date}');openDetail('${date}','expense','${x.c}')" ondblclick="event.stopPropagation()"><span class="catChipLeft"><span class="catDot" style="background:#fff"></span><span class="catName">${x.c}</span></span><span class="catAmt">${money(x.v)}</span></button>`).join("");
+  document.getElementById("weekCategoryLimits").innerHTML=budgetCards(weekExp,days[0],days[6]);document.getElementById("weekGrid").innerHTML=days.map(d=>{
+    const date=localDate(d),exp=weekExp.filter(x=>x.date===date),spent=sum(exp),weekend=d.getDay()===0||d.getDay()===6,dailyBudget=dailyLimit(d),available=dailyBudget-spent,selected=date===selectedEntryDate;
+    const chips=CATEGORIES.map(c=>({c,v:sum(exp.filter(x=>(x.category||"Autres")===c))})).filter(x=>x.v>0).map(x=>`<button type="button" class="catChip" style="background:${COLORS[x.c]}" onclick="event.stopPropagation();selectWeekDate('${date}');openDetail('${date}','expense','${x.c}')" ondblclick="event.stopPropagation()"><span class="catChipLeft"><span class="catDot" style="background:#fff"></span><span class="catName">${x.c}</span></span><span class="catAmt" title="Plafond indicatif : ${money(dailyLimit(d,x.c))}">${money(x.v)}</span></button>`).join("");
     return `<div class="dayCard ${date===today?"today":""} ${weekend?"weekendDay":""} ${selected?"selected":""}" data-date="${date}" role="button" tabindex="0" title="Double-cliquer pour voir le détail du jour" aria-label="${d.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long"})} : double-cliquer pour voir le détail du jour" onclick="selectWeekDate('${date}')" ondblclick="openDetail('${date}','expense','')" onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();openDetail('${date}','expense','')}">
       <div class="dayTop">
         <div><div class="dayName">${d.toLocaleDateString("fr-FR",{weekday:"long"})}</div><div class="dayNum">${d.getDate()}<span class="dayMonth">${d.toLocaleDateString("fr-FR",{month:"short"}).replace(".","")}</span></div></div>
@@ -1302,7 +1327,7 @@ function renderWeek(){
 }
 function syncQuickCategory(category){
   const select=document.getElementById("quickCategory");
-  const chosen=CATEGORIES.includes(category)?category:"Autre";
+  const chosen=CATEGORIES.includes(category)?category:"Autres";
   select.value=chosen;
   document.querySelectorAll("#quickCategoryPictos .categoryPicto").forEach(button=>button.classList.toggle("active",button.dataset.cat===chosen));
 }
@@ -1313,9 +1338,9 @@ function openDetail(date,kind="expense",category=""){
   const day=parseLocal(date);
   const items=data.expenses.filter(item=>item.date===date).sort((a,b)=>String(b.id).localeCompare(String(a.id)));
   const total=sum(items);
-  const dayBudget=(day.getDay()===0||day.getDay()===6)?20:30;
+  const dayBudget=dailyLimit(day);
   const remaining=dayBudget-total;
-  const icons={Travail:"💼",Course:"🛒",Tylice:"🎨",Soirée:"🍸",Weekend:"🏕️",Autre:"•••"};
+  const icons=CATEGORY_ICONS;
   document.getElementById("detailTitle").textContent="Détail du jour";
   document.getElementById("detailSub").textContent=day.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
   document.getElementById("detailCount").textContent=`${items.length} dépense${items.length>1?"s":""}`;
@@ -1323,8 +1348,8 @@ function openDetail(date,kind="expense",category=""){
     <div class="dayDetailStat dayDetailStatMain"><span>Total dépensé</span><strong>${money(total)}</strong></div>
     <div class="dayDetailStat"><span>Budget</span><strong>${money(dayBudget)}</strong></div>
     <div class="dayDetailStat"><span>Disponible</span><strong class="${remaining<0?"negative":"positive"}">${money(remaining)}</strong></div>`;
-  const groups=CATEGORIES.map(cat=>({cat,items:items.filter(item=>(CATEGORIES.includes(item.category)?item.category:"Autre")===cat)})).filter(group=>group.items.length);
-  document.getElementById("detailList").innerHTML=groups.length?groups.map(group=>{
+  const groups=CATEGORIES.map(cat=>({cat,items:items.filter(item=>(CATEGORIES.includes(item.category)?item.category:"Autres")===cat)})).filter(group=>group.items.length);
+  document.getElementById("detailList").innerHTML=budgetCards(items,day,day)+(groups.length?groups.map(group=>{
     const subtotal=sum(group.items);
     return `<section class="detailGroup" style="--group-color:${COLORS[group.cat]}" aria-label="Catégorie ${esc(group.cat)}">
       <div class="detailGroupHead">
@@ -1342,12 +1367,12 @@ function openDetail(date,kind="expense",category=""){
         </div>
       </div>`).join("")}</div>
     </section>`;
-  }).join(""):'<div class="empty">Aucune dépense enregistrée pour ce jour.</div>';
+  }).join(""):'<div class="empty">Aucune dépense enregistrée pour ce jour.</div>');
   document.getElementById("quickAddTitle").textContent="Ajouter une dépense";
   document.getElementById("quickDate").value=date;
   document.getElementById("quickLabel").value="";
   document.getElementById("quickAmount").value="";
-  syncQuickCategory(CATEGORIES.includes(category)?category:"Travail");
+  syncQuickCategory(CATEGORIES.includes(category)?category:"Self");
   document.getElementById("detailBackdrop").classList.add("open");
   document.body.classList.add("dayDetailOpen");
 }
@@ -1362,7 +1387,7 @@ function quickAddOperation(){
   const label=document.getElementById("quickLabel").value.trim();
   const amount=Number(document.getElementById("quickAmount").value);
   const date=document.getElementById("quickDate").value;
-  const category=document.getElementById("quickCategory").value||"Autre";
+  const category=document.getElementById("quickCategory").value||"Autres";
   if(!label||!Number.isFinite(amount)||amount<=0||!/^\d{4}-\d{2}-\d{2}$/.test(date)){
     toast("Renseigne un libellé, un montant et une date valides");return;
   }
@@ -1400,7 +1425,7 @@ function weightedMonthSeriesFor(anchor){
   const pts=[];
   for(let d=1;d<=end;d++){
     const date=new Date(y,m,d),key=localDate(date),spent=expenseTotals.get(key)||0;
-    const weekend=date.getDay()===0||date.getDay()===6,budget=weekend?20:30,diff=budget-spent;
+    const weekend=date.getDay()===0||date.getDay()===6,budget=dailyLimit(date),diff=budget-spent;
     cumulative+=diff;
     pts.push({date,day:d,value:Math.round(cumulative*100)/100,spent,budget,diff,weekend});
   }
@@ -1449,7 +1474,7 @@ function renderWeightedTrend(){
  legend.innerHTML=series.map(o=>`<span class="trendMonthLabel ${o.index===0?"current":""}" title="${o.anchor.toLocaleDateString("fr-FR",{month:"long",year:"numeric"})}"><i style="background:${o.color}"></i>${o.anchor.toLocaleDateString("fr-FR",{month:"short",year:"2-digit"})}</span>`).join("");
 }
 function setMobilePeriod(period){if(!["day","week","month"].includes(period))return;mobilePeriod=period;["day","week","month"].forEach(p=>document.getElementById("mp"+p[0].toUpperCase()+p.slice(1))?.classList.toggle("active",p===period));renderMobileSimple()}
-function shiftMobilePeriod(n){const d=new Date(mobileAnchor);if(mobilePeriod==="day")d.setDate(d.getDate()+n);else if(mobilePeriod==="week")d.setDate(d.getDate()+n*7);else d.setMonth(d.getMonth()+n);mobileAnchor=d;renderMobileSimple()}
+function shiftMobilePeriod(n){const d=new Date(mobileAnchor);if(mobilePeriod==="day")d.setDate(d.getDate()+n);else if(mobilePeriod==="week")d.setDate(d.getDate()+n*7);else{d.setDate(1);d.setMonth(d.getMonth()+n)}mobileAnchor=d;renderMobileSimple()}
 function mobileRange(){const a=new Date(mobileAnchor);let from,to;if(mobilePeriod==="week"){from=startOfWeek(a);to=addDays(from,6)}else if(mobilePeriod==="month"){from=new Date(a.getFullYear(),a.getMonth(),1);to=new Date(a.getFullYear(),a.getMonth()+1,0)}else{from=new Date(a.getFullYear(),a.getMonth(),a.getDate());to=new Date(from)}from.setHours(0,0,0,0);to.setHours(23,59,59,999);return{from,to}}
 function mobilePeriodText(from,to){if(mobilePeriod==="day")return from.toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"});if(mobilePeriod==="week")return from.toLocaleDateString("fr-FR",{day:"numeric",month:"short"})+" – "+to.toLocaleDateString("fr-FR",{day:"numeric",month:"short"});return from.toLocaleDateString("fr-FR",{month:"long",year:"numeric"})}
 function renderMobileWeekDates(from){
@@ -1461,7 +1486,7 @@ function renderMobileWeekDates(from){
     return `<button type="button" class="mobileWeekDay ${date===selectedEntryDate?"selected":""}" onclick="selectWeekDate('${date}',true)"><span>${d.toLocaleDateString("fr-FR",{weekday:"short"}).replace(".","")}</span><strong>${d.getDate()}</strong></button>`;
   }).join("");
 }
-function renderMobileSimple(){const home=document.getElementById("mobileHome");if(!home)return;const{from,to}=mobileRange(),fromKey=localDate(from),toKey=localDate(to),items=data.expenses.filter(x=>x.date>=fromKey&&x.date<=toKey),total=sum(items);document.getElementById("mobilePeriodLabel").textContent=mobilePeriodText(from,to);renderMobileWeekDates(from);const cats=CATEGORIES.map(c=>({c,v:sum(items.filter(x=>(x.category||"Autre")===c))})).filter(x=>x.v>0);const donut=document.getElementById("mobileDonut"),r=86,circ=2*Math.PI*r;let off=0;const rings=cats.map(x=>{const len=total?x.v/total*circ:0,svg=`<circle cx="120" cy="120" r="${r}" fill="none" stroke="${COLORS[x.c]}" stroke-width="34" stroke-dasharray="${len} ${circ-len}" stroke-dashoffset="${-off}"/>`;off+=len;return svg}).join("");donut.innerHTML=`<svg viewBox="0 0 240 240"><circle cx="120" cy="120" r="${r}" fill="none" stroke="#e9eeea" stroke-width="34"/>${rings}</svg><div class="mobileDonutCenter"><div><b>${money(total)}</b><span>Dépenses</span></div></div>`;document.getElementById("mobileCatList").innerHTML=cats.length?cats.sort((a,b)=>b.v-a.v).map(x=>{const pct=total?Math.round(x.v/total*100):0;return`<button type="button" class="mobileCatRow" onclick="openMobileCategoryDetails('${x.c}')" aria-label="Voir les dépenses de la catégorie ${x.c}"><span class="mobileCatLeft"><span class="mobileCatDot" style="background:${COLORS[x.c]}"></span><span class="mobileCatName">${x.c}</span></span><span class="mobileCatPct">${pct} %</span><span class="mobileCatValue">${money(x.v)}</span><span class="mobileCatChevron" aria-hidden="true">›</span></button>`}).join(""):'<div class="mobileEmpty">Aucune dépense sur cette période.</div>'}
+function renderMobileSimple(){const home=document.getElementById("mobileHome");if(!home)return;const{from,to}=mobileRange(),fromKey=localDate(from),toKey=localDate(to),items=data.expenses.filter(x=>x.date>=fromKey&&x.date<=toKey),total=sum(items);document.getElementById("mobilePeriodLabel").textContent=mobilePeriodText(from,to);renderMobileWeekDates(from);const cats=budgetRows(items,from,to),limit=rangeBudget(from,to);document.getElementById("mobileBudgetSummary").innerHTML='<span>Budget <strong>'+money(limit)+'</strong></span><span>'+(total>limit?'Dépassement':'Disponible')+' <strong class="'+(total>limit?'negative':'')+'">'+money(Math.abs(limit-total))+'</strong></span>';const donut=document.getElementById("mobileDonut"),r=86,circ=2*Math.PI*r;let off=0;const rings=cats.filter(x=>x.v>0).map(x=>{const len=total?x.v/total*circ:0,svg=`<circle cx="120" cy="120" r="${r}" fill="none" stroke="${COLORS[x.c]}" stroke-width="34" stroke-dasharray="${len} ${circ-len}" stroke-dashoffset="${-off}"/>`;off+=len;return svg}).join("");donut.innerHTML=`<svg viewBox="0 0 240 240"><circle cx="120" cy="120" r="${r}" fill="none" stroke="#e9eeea" stroke-width="34"/>${rings}</svg><div class="mobileDonutCenter"><div><b>${money(total)}</b><span>Dépenses</span></div></div>`;document.getElementById("mobileCatList").innerHTML=cats.length?cats.map(x=>{const pct=total?Math.round(x.v/total*100):0;return`<button type="button" class="mobileCatRow" onclick="openMobileCategoryDetails('${x.c}')" aria-label="Voir les dépenses de la catégorie ${x.c}"><span class="mobileCatLeft"><span class="mobileCatDot" style="background:${COLORS[x.c]}"></span><span class="mobileCatName">${x.c}</span></span><span class="mobileCatPct">${pct} %</span><span class="mobileCatValue ${x.v>x.limit?"negative":""}">${money(x.v)}<small class="v6MobileCap">/ ${money(x.limit)}</small></span><span class="mobileCatChevron" aria-hidden="true">›</span>${budgetBar(x.v,x.limit)}</button>`}).join(""):'<div class="mobileEmpty">Aucune dépense sur cette période.</div>'}
 
 function openMobileCategoryDetails(category){
   if(!CATEGORIES.includes(category))return;
@@ -1481,12 +1506,12 @@ function renderMobileCategoryDetails(){
   if(!category)return;
   const range=mobileRange();
   const fromKey=localDate(range.from),toKey=localDate(range.to);
-  const items=data.expenses.filter(item=>item.date>=fromKey&&item.date<=toKey&&(CATEGORIES.includes(item.category)?item.category:"Autre")===category)
+  const items=data.expenses.filter(item=>item.date>=fromKey&&item.date<=toKey&&(CATEGORIES.includes(item.category)?item.category:"Autres")===category)
     .sort((a,b)=>b.date.localeCompare(a.date)||String(b.id).localeCompare(String(a.id)));
   document.getElementById("mobileCategoryTitle").textContent=category;
   document.getElementById("mobileCategorySubtitle").textContent=mobilePeriodText(range.from,range.to);
   document.getElementById("mobileCategoryCount").textContent=items.length+" dépense"+(items.length>1?"s":"");
-  document.getElementById("mobileCategoryTotal").textContent=money(sum(items));
+  document.getElementById("mobileCategoryTotal").textContent=money(sum(items))+" / "+money(rangeBudget(range.from,range.to,category));
   let previousDate="";
   const rows=items.map(item=>{
     let heading="";
@@ -1506,7 +1531,7 @@ function openMobileAdd(date=selectedEntryDate,editId=""){
   document.getElementById("mobileAmount").value=item?item.amount:"";
   document.getElementById("mobileLabel").value=item?item.label:"";
   document.getElementById("mobileDate").value=item?item.date:date;
-  const category=item?(CATEGORIES.includes(item.category)?item.category:"Autre"):"Travail";
+  const category=item?(item.category==="Tylice"?"Tylice":canonicalCategory(item.category)):"Self";
   document.getElementById("mobileCategory").value=category;
   syncCategoryPicker("mobile",category);
   document.getElementById("mobileAddBackdrop").classList.add("open");
@@ -1517,7 +1542,7 @@ function editMobileExpense(id){closeMobileCategoryDetails();openMobileAdd(select
 function saveMobileExpense(){
   const amount=Number(document.getElementById("mobileAmount").value);
   const label=document.getElementById("mobileLabel").value.trim();
-  const category=document.getElementById("mobileCategory").value||"Autre";
+  const category=document.getElementById("mobileCategory").value||"Autres";
   const date=document.getElementById("mobileDate").value;
   const editId=document.getElementById("mobileEditId").value;
   if(!Number.isFinite(amount)||amount<=0||!label||!/^\d{4}-\d{2}-\d{2}$/.test(date)||Number.isNaN(parseLocal(date).getTime())){
@@ -1538,12 +1563,12 @@ function saveMobileExpense(){
 
 function download(name,content,type){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([content],{type}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500)}function exportJSON(){download(`fortuna-${localDate()}.json`,JSON.stringify(data,null,2),"application/json")}function exportCSV(){
  const rows=[["Date","Type","Libellé","Catégorie","Montant"],
-  ...data.expenses.map(x=>[x.date,"Dépense",x.label,x.category||"Autre",x.amount]),
+  ...data.expenses.map(x=>[x.date,"Dépense",x.label,x.category||"Autres",x.amount]),
   ...(data.tyliceExpenses||[]).map(x=>[x.date,"Dépense Tylice",x.label,"Tylice",x.amount]),
   ...futureItems().map(x=>["","Dépense future",x.label,"",x.amount])];
  const head=rows.shift();rows.sort((a,b)=>String(b[0]).localeCompare(String(a[0])));rows.unshift(head);
  download(`fortuna-${localDate()}.csv`,"\ufeff"+rows.map(r=>r.map(v=>`"${String(v).replaceAll('"','""')}"`).join(";")).join("\n"),"text/csv;charset=utf-8");
-}function importJSON(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const x=JSON.parse(r.result);if(!Array.isArray(x.expenses)||!Array.isArray(x.incomes))throw 0;if(confirm(`Importer ${x.expenses.length} dépenses ?`)){data={version:507,updatedAt:new Date().toISOString(),expenses:x.expenses,tyliceExpenses:Array.isArray(x.tyliceExpenses)?x.tyliceExpenses:[],tyliceResetV4R6:true,tyliceProjects:Array.isArray(x.tyliceProjects)?x.tyliceProjects:[],futureExpenses:Array.isArray(x.futureExpenses)?x.futureExpenses:[],incomes:x.incomes,apartmentBudget:x.apartmentBudget&&Array.isArray(x.apartmentBudget.items)?x.apartmentBudget:undefined,savings:x.savings&&typeof x.savings==="object"?x.savings:undefined,expectedPayments:Array.isArray(x.expectedPayments)?x.expectedPayments:[]};normalizeTylice(data);localStorage.setItem(STORAGE_KEY,JSON.stringify(data));localStorage.setItem(DIRTY_KEY,"1");renderAll();scheduleCloud(0);toast("Import enregistré")}}catch(_){alert("Fichier Fortuna invalide.")}e.target.value=""};r.readAsText(f)}function updateAuthUI(){document.getElementById("googleBtn").classList.toggle("hidden",!!firebaseUser);document.getElementById("logoutBtn").classList.toggle("hidden",!firebaseUser)}async function googleLogin(){if(window.firebaseBackend)try{await window.firebaseBackend.login()}catch(e){console.error(e);setSync("Erreur connexion","err")}}async function googleLogout(){if(window.firebaseBackend)await window.firebaseBackend.logout()}function validRemote(x){return x&&Array.isArray(x.expenses)&&Array.isArray(x.incomes)}async function handleFirebaseUser(user){firebaseUser=user||null;updateAuthUI();if(!user){setSync("Local");return}setSync("Comparaison…","work");try{const snap=await window.firebaseBackend.read(user.uid),remote=snap.exists()?snap.data().fortuna:null;if(!validRemote(remote)){await pushCloud();return}normalizeTylice(remote);const localHas=data.expenses.length||(data.futureExpenses||[]).length||(data.tyliceExpenses||[]).length||(data.tyliceProjects||[]).length||data.incomes.length||!!data.apartmentBudget,remoteHas=remote.expenses.length||(remote.futureExpenses||[]).length||(remote.tyliceExpenses||[]).length||(remote.tyliceProjects||[]).length||remote.incomes.length||!!remote.apartmentBudget;if(!localHas&&remoteHas){saveRemoteCopy(remote);setSync("Synchronisé","ok");return}if(localHas&&!remoteHas){await pushCloud();return}const lt=Date.parse(data.updatedAt||0)||0,rt=Date.parse(remote.updatedAt||0)||0,dirty=localStorage.getItem(DIRTY_KEY)==="1";if(rt>lt+1000){saveRemoteCopy(remote);setSync("Synchronisé","ok");toast("Version en ligne récupérée")}else if(lt>rt+1000||dirty){await pushCloud()}else if(JSON.stringify(remote)!==JSON.stringify(data)){saveRemoteCopy(remote);setSync("Synchronisé","ok")}else{localStorage.removeItem(DIRTY_KEY);setSync("Synchronisé","ok")}}catch(e){console.error(e);setSync("Sync indisponible","err")}}async function pushCloud(){if(!firebaseUser||!window.firebaseBackend||syncInProgress)return;syncInProgress=true;setSync("Enregistrement…","work");try{await window.firebaseBackend.write(firebaseUser.uid,data);localStorage.removeItem(DIRTY_KEY);setSync("Synchronisé","ok")}catch(e){console.error(e);setSync("Erreur sync","err");throw e}finally{syncInProgress=false}}function scheduleCloud(delay=600){if(!firebaseUser||!window.firebaseBackend)return;setSync("Enregistrement…","work");clearTimeout(syncTimer);syncTimer=setTimeout(()=>pushCloud().catch(()=>{}),delay)}async function manualSync(){if(!firebaseUser){setSync("Connexion Google…","work");await googleLogin();return}await pushCloud();toast("Synchronisation terminée")}window.handleFirebaseUser=handleFirebaseUser;init();
+}function importJSON(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const x=JSON.parse(r.result);if(!Array.isArray(x.expenses)||!Array.isArray(x.incomes))throw 0;if(confirm(`Importer ${x.expenses.length} dépenses ?`)){data={version:601,updatedAt:new Date().toISOString(),expenses:x.expenses,tyliceExpenses:Array.isArray(x.tyliceExpenses)?x.tyliceExpenses:[],tyliceResetV4R6:true,tyliceProjects:Array.isArray(x.tyliceProjects)?x.tyliceProjects:[],futureExpenses:Array.isArray(x.futureExpenses)?x.futureExpenses:[],incomes:x.incomes,apartmentBudget:x.apartmentBudget&&Array.isArray(x.apartmentBudget.items)?x.apartmentBudget:undefined,savings:x.savings&&typeof x.savings==="object"?x.savings:undefined,expectedPayments:Array.isArray(x.expectedPayments)?x.expectedPayments:[]};normalizeTylice(data);localStorage.setItem(STORAGE_KEY,JSON.stringify(data));localStorage.setItem(DIRTY_KEY,"1");renderAll();scheduleCloud(0);toast("Import enregistré")}}catch(_){alert("Fichier Fortuna invalide.")}e.target.value=""};r.readAsText(f)}function updateAuthUI(){document.getElementById("googleBtn").classList.toggle("hidden",!!firebaseUser);document.getElementById("logoutBtn").classList.toggle("hidden",!firebaseUser)}async function googleLogin(){if(window.firebaseBackend)try{await window.firebaseBackend.login()}catch(e){console.error(e);setSync("Erreur connexion","err")}}async function googleLogout(){if(window.firebaseBackend)await window.firebaseBackend.logout()}function validRemote(x){return x&&Array.isArray(x.expenses)&&Array.isArray(x.incomes)}async function handleFirebaseUser(user){firebaseUser=user||null;updateAuthUI();if(!user){setSync("Local");return}setSync("Comparaison…","work");try{const snap=await window.firebaseBackend.read(user.uid),remote=snap.exists()?snap.data().fortuna:null;if(!validRemote(remote)){await pushCloud();return}normalizeTylice(remote);const localHas=data.expenses.length||(data.futureExpenses||[]).length||(data.tyliceExpenses||[]).length||(data.tyliceProjects||[]).length||data.incomes.length||!!data.apartmentBudget,remoteHas=remote.expenses.length||(remote.futureExpenses||[]).length||(remote.tyliceExpenses||[]).length||(remote.tyliceProjects||[]).length||remote.incomes.length||!!remote.apartmentBudget;if(!localHas&&remoteHas){saveRemoteCopy(remote);setSync("Synchronisé","ok");return}if(localHas&&!remoteHas){await pushCloud();return}const lt=Date.parse(data.updatedAt||0)||0,rt=Date.parse(remote.updatedAt||0)||0,dirty=localStorage.getItem(DIRTY_KEY)==="1";if(rt>lt+1000){saveRemoteCopy(remote);setSync("Synchronisé","ok");toast("Version en ligne récupérée")}else if(lt>rt+1000||dirty){await pushCloud()}else if(JSON.stringify(remote)!==JSON.stringify(data)){saveRemoteCopy(remote);setSync("Synchronisé","ok")}else{localStorage.removeItem(DIRTY_KEY);setSync("Synchronisé","ok")}}catch(e){console.error(e);setSync("Sync indisponible","err")}}async function pushCloud(){if(!firebaseUser||!window.firebaseBackend||syncInProgress)return;syncInProgress=true;setSync("Enregistrement…","work");try{await window.firebaseBackend.write(firebaseUser.uid,data);localStorage.removeItem(DIRTY_KEY);setSync("Synchronisé","ok")}catch(e){console.error(e);setSync("Erreur sync","err");throw e}finally{syncInProgress=false}}function scheduleCloud(delay=600){if(!firebaseUser||!window.firebaseBackend)return;setSync("Enregistrement…","work");clearTimeout(syncTimer);syncTimer=setTimeout(()=>pushCloud().catch(()=>{}),delay)}async function manualSync(){if(!firebaseUser){setSync("Connexion Google…","work");await googleLogin();return}await pushCloud();toast("Synchronisation terminée")}window.handleFirebaseUser=handleFirebaseUser;init();
 </script>
 <script type="module">import{initializeApp}from"https://www.gstatic.com/firebasejs/12.19.0/firebase-app.js";import{getAuth,GoogleAuthProvider,signInWithPopup,signOut,onAuthStateChanged}from"https://www.gstatic.com/firebasejs/12.19.0/firebase-auth.js";import{getFirestore,doc,getDoc,setDoc}from"https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore.js";const firebaseConfig={apiKey:"AIzaSyCExYF7ivk5gJ8vcQpktPs2QV-Z1g-hkSM",authDomain:"budget-travaux-4993c.firebaseapp.com",projectId:"budget-travaux-4993c",storageBucket:"budget-travaux-4993c.firebasestorage.app",messagingSenderId:"875990842282",appId:"1:875990842282:web:827e4b96895a7efab949d3"};try{const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app),budgetDoc=uid=>doc(db,"users",uid,"budgets","main");window.firebaseBackend={login:()=>signInWithPopup(auth,new GoogleAuthProvider()),logout:()=>signOut(auth),read:uid=>getDoc(budgetDoc(uid)),write:(uid,fortuna)=>setDoc(budgetDoc(uid),{fortuna},{merge:true})};onAuthStateChanged(auth,user=>window.handleFirebaseUser?.(user))}catch(e){console.error(e);document.getElementById("syncStatus")?.classList.add("err")}</script>
 </body></html>
